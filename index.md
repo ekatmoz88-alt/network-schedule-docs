@@ -10,7 +10,7 @@ permalink: /
   <p class="lead">
     Техническая документация сетевого планировщика и доказательная реконструкция
     доступной модели: узлы, коммутаторы, дуплексные линии, параметры каналов,
-    потоки данных, временные слоты и отдельный контекст физического испытательного стенда.
+    потоки данных и временные слоты.
   </p>
   <div class="hero-meta" aria-label="Project topics">
     <span class="chip">Network topology</span>
@@ -18,7 +18,6 @@ permalink: /
     <span class="chip">Wormhole routing</span>
     <span class="chip">SpaceWire</span>
     <span class="chip">Time slots</span>
-    <span class="chip">Test bench</span>
   </div>
   <div class="hero-actions">
     <a class="button" href="{{ '/docs/overview/' | relative_url }}">Обзор проекта →</a>
@@ -27,13 +26,15 @@ permalink: /
   <div class="note">
     <strong>Границы реконструкции.</strong> Доступные материалы не подтверждают полное воспроизведение
     оригинального приложения, алгоритма планирования или аппаратной конфигурации. Неподтверждённые
-    детали не достраиваются предположениями. Физическая конфигурация стенда является закрытой\n    информацией и полностью исключена из публичной документации.
+    детали не достраиваются предположениями. Физическая конфигурация стенда является закрытой
+    информацией и полностью исключена из публичной документации. Физическая конфигурация стенда является закрытой
+    информацией и полностью исключена из публичной документации.
   </div>
 </section>
 
 <section class="section" id="architecture">
   <div class="section-heading"><span class="section-index">01</span><h2>Модель и архитектура сети</h2></div>
-  <p class="section-intro">Структура программной модели описывается отдельно от физической схемы испытательного стенда.</p>
+  <p class="section-intro">Публичная документация описывает логическую модель сети. Закрытая физическая конфигурация стенда не публикуется и не реконструируется.</p>
   <div class="cards">
     <article class="card">
       <div class="card-top"><span class="card-icon">SYS</span><span class="card-type">Project overview</span></div>
@@ -58,9 +59,9 @@ permalink: /
     </article>
     <article class="card">
       <div class="card-top"><span class="card-icon">LAB</span><span class="card-type">Physical context</span></div>
-      <h3>Физический испытательный стенд</h3>
-      <p>Оборудование и физические соединения рассматриваются как отдельный слой исходных материалов.</p>
-      <div class="card-links"><a href="{{ '/docs/architecture/test-bench/' | relative_url }}">Открыть описание стенда →</a></div>
+      <h3>Ограничения публикации</h3>
+      <p>Физическая конфигурация стенда является закрытой информацией и не входит в публичную документацию.</p>
+      <div class="card-links"><a href="{{ '/docs/architecture/test-bench/' | relative_url }}">Правила публикации →</a></div>
     </article>
   </div>
 </section>
