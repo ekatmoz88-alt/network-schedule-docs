@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Network Schedule
-description: Evidence-based documentation of a network scheduling application, its topology, time-slot scheduling and physical test-bench context.
+description: Evidence-based documentation of a network scheduling application, its logical topology and time-slot scheduling.
 permalink: /
 ---
 <section id="overview">
@@ -27,7 +27,7 @@ permalink: /
   <div class="note">
     <strong>Границы реконструкции.</strong> Доступные материалы не подтверждают полное воспроизведение
     оригинального приложения, алгоритма планирования или аппаратной конфигурации. Неподтверждённые
-    детали не достраиваются предположениями.
+    детали не достраиваются предположениями. Физическая конфигурация стенда является закрытой\n    информацией и полностью исключена из публичной документации.
   </div>
 </section>
 
@@ -153,7 +153,7 @@ permalink: /
     <article class="card">
       <div class="card-top"><span class="card-icon">CHK</span><span class="card-type">Verification</span></div>
       <h3>Проверка и открытые вопросы</h3>
-      <p>Контрольный список для сверки топологии, параметров каналов, временной модели и физических соединений.</p>
+      <p>Контрольный список для сверки топологии, параметров каналов, временной модели и закрытых физических сведений.</p>
       <div class="card-links"><a href="{{ '/docs/verification/' | relative_url }}">Открыть чек-лист →</a></div>
     </article>
   </div>
